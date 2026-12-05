@@ -50,12 +50,12 @@
 <rect x="42" y="74" width="48" height="2.5" rx="1.2" fill="url(#edgeG)"/>
 <text x="44" y="99" font-size="10" letter-spacing="1.6" fill="#8b9bc2">CONTRIBUTIONS · 1Y</text>
 <text x="44" y="134" font-family="'Segoe UI',Inter,'Helvetica Neue',Arial,sans-serif" font-size="28" font-weight="700" fill="#e8eefc"
-      class="num" style="animation-delay:-0.0s">221</text>
+      class="num" style="animation-delay:-0.0s">223</text>
 <rect x="242" y="74" width="200" height="76" rx="10" fill="#0e1a35" stroke="#1d2b4f"/>
 <rect x="254" y="74" width="48" height="2.5" rx="1.2" fill="url(#edgeG)"/>
 <text x="256" y="99" font-size="10" letter-spacing="1.6" fill="#8b9bc2">CURRENT STREAK</text>
 <text x="256" y="134" font-family="'Segoe UI',Inter,'Helvetica Neue',Arial,sans-serif" font-size="28" font-weight="700" fill="#e8eefc"
-      class="num" style="animation-delay:-0.5s">0 d</text>
+      class="num" style="animation-delay:-0.5s">1 d</text>
 <rect x="30" y="162" width="200" height="76" rx="10" fill="#0e1a35" stroke="#1d2b4f"/>
 <rect x="42" y="162" width="48" height="2.5" rx="1.2" fill="url(#edgeG)"/>
 <text x="44" y="187" font-size="10" letter-spacing="1.6" fill="#8b9bc2">LONGEST STREAK</text>
@@ -65,7 +65,7 @@
 <rect x="254" y="162" width="48" height="2.5" rx="1.2" fill="url(#edgeG)"/>
 <text x="256" y="187" font-size="10" letter-spacing="1.6" fill="#8b9bc2">PUBLIC REPOS</text>
 <text x="256" y="222" font-family="'Segoe UI',Inter,'Helvetica Neue',Arial,sans-serif" font-size="28" font-weight="700" fill="#e8eefc"
-      class="num" style="animation-delay:-1.5s">72</text>
+      class="num" style="animation-delay:-1.5s">73</text>
 <rect x="30" y="250" width="200" height="76" rx="10" fill="#0e1a35" stroke="#1d2b4f"/>
 <rect x="42" y="250" width="48" height="2.5" rx="1.2" fill="url(#edgeG)"/>
 <text x="44" y="275" font-size="10" letter-spacing="1.6" fill="#8b9bc2">STARS EARNED</text>
@@ -78,45 +78,45 @@
       class="num" style="animation-delay:-2.5s">14</text>
 <text x="500" y="84" font-size="10.5" letter-spacing="2" fill="#8b9bc2">TOP LANGUAGES · BY REPOSITORY</text>
 <text x="500" y="112" font-size="12" fill="#e8eefc">Python</text>
-<text x="900" y="112" text-anchor="end" font-size="11.5" fill="#8b9bc2">36 repos · 57%</text>
+<text x="900" y="112" text-anchor="end" font-size="11.5" fill="#8b9bc2">37 repos · 58%</text>
 <rect x="500" y="119" width="400" height="6" rx="3" fill="#1d2b4f" opacity="0.6"/>
 <g style="transform-box:fill-box;transform-origin:left center"><rect class="bar" style="animation-delay:0.00s"
    x="500" y="119" width="400.0" height="6" rx="3" fill="#2dd4bf"/></g>
 <text x="500" y="150" font-size="12" fill="#e8eefc">JavaScript</text>
-<text x="900" y="150" text-anchor="end" font-size="11.5" fill="#8b9bc2">13 repos · 21%</text>
+<text x="900" y="150" text-anchor="end" font-size="11.5" fill="#8b9bc2">13 repos · 20%</text>
 <rect x="500" y="157" width="400" height="6" rx="3" fill="#1d2b4f" opacity="0.6"/>
 <g style="transform-box:fill-box;transform-origin:left center"><rect class="bar" style="animation-delay:0.12s"
-   x="500" y="157" width="144.4" height="6" rx="3" fill="#2dd4bf"/></g>
+   x="500" y="157" width="140.5" height="6" rx="3" fill="#2dd4bf"/></g>
 <text x="500" y="188" font-size="12" fill="#e8eefc">TypeScript</text>
 <text x="900" y="188" text-anchor="end" font-size="11.5" fill="#8b9bc2">7 repos · 11%</text>
 <rect x="500" y="195" width="400" height="6" rx="3" fill="#1d2b4f" opacity="0.6"/>
 <g style="transform-box:fill-box;transform-origin:left center"><rect class="bar" style="animation-delay:0.24s"
-   x="500" y="195" width="77.8" height="6" rx="3" fill="#2dd4bf"/></g>
+   x="500" y="195" width="75.7" height="6" rx="3" fill="#2dd4bf"/></g>
 <text x="500" y="226" font-size="12" fill="#e8eefc">HTML</text>
 <text x="900" y="226" text-anchor="end" font-size="11.5" fill="#8b9bc2">4 repos · 6%</text>
 <rect x="500" y="233" width="400" height="6" rx="3" fill="#1d2b4f" opacity="0.6"/>
 <g style="transform-box:fill-box;transform-origin:left center"><rect class="bar" style="animation-delay:0.36s"
-   x="500" y="233" width="44.4" height="6" rx="3" fill="#2dd4bf"/></g>
+   x="500" y="233" width="43.2" height="6" rx="3" fill="#2dd4bf"/></g>
 <text x="500" y="264" font-size="12" fill="#e8eefc">Jupyter Notebook</text>
 <text x="900" y="264" text-anchor="end" font-size="11.5" fill="#8b9bc2">2 repos · 3%</text>
 <rect x="500" y="271" width="400" height="6" rx="3" fill="#1d2b4f" opacity="0.6"/>
 <g style="transform-box:fill-box;transform-origin:left center"><rect class="bar" style="animation-delay:0.48s"
-   x="500" y="271" width="22.2" height="6" rx="3" fill="#2dd4bf"/></g>
+   x="500" y="271" width="21.6" height="6" rx="3" fill="#2dd4bf"/></g>
 <text x="500" y="302" font-size="12" fill="#e8eefc">Kotlin</text>
 <text x="900" y="302" text-anchor="end" font-size="11.5" fill="#8b9bc2">1 repo · 2%</text>
 <rect x="500" y="309" width="400" height="6" rx="3" fill="#1d2b4f" opacity="0.6"/>
 <g style="transform-box:fill-box;transform-origin:left center"><rect class="bar" style="animation-delay:0.60s"
-   x="500" y="309" width="11.1" height="6" rx="3" fill="#2dd4bf"/></g>
-<text x="40" y="352" font-size="10.5" letter-spacing="2" fill="#8b9bc2">CONTRIBUTION PULSE · LAST 30 DAYS · 16 TOTAL</text>
+   x="500" y="309" width="10.8" height="6" rx="3" fill="#2dd4bf"/></g>
+<text x="40" y="352" font-size="10.5" letter-spacing="2" fill="#8b9bc2">CONTRIBUTION PULSE · LAST 30 DAYS · 18 TOTAL</text>
 <line x1="40" y1="374" x2="900" y2="374" stroke="#1d2b4f" stroke-dasharray="2 5"/>
 <text x="900" y="370" text-anchor="end" font-size="9.5" fill="#4b5a80">7</text>
 <line x1="40" y1="440" x2="900" y2="440" stroke="#1d2b4f"/>
 <g clip-path="url(#reveal)">
-  <path d="M40.0 440.0 L69.7 440.0 L99.3 440.0 L129.0 440.0 L158.6 421.1 L188.3 440.0 L217.9 440.0 L247.6 421.1 L277.2 430.6 L306.9 421.1 L336.6 440.0 L366.2 430.6 L395.9 440.0 L425.5 430.6 L455.2 374.0 L484.8 440.0 L514.5 440.0 L544.1 440.0 L573.8 440.0 L603.4 440.0 L633.1 440.0 L662.8 440.0 L692.4 440.0 L722.1 440.0 L751.7 440.0 L781.4 440.0 L811.0 440.0 L840.7 440.0 L870.3 440.0 L900.0 440.0 L900.0 440 L40.0 440 Z" fill="url(#areaG)"/>
-  <path d="M40.0 440.0 L69.7 440.0 L99.3 440.0 L129.0 440.0 L158.6 421.1 L188.3 440.0 L217.9 440.0 L247.6 421.1 L277.2 430.6 L306.9 421.1 L336.6 440.0 L366.2 430.6 L395.9 440.0 L425.5 430.6 L455.2 374.0 L484.8 440.0 L514.5 440.0 L544.1 440.0 L573.8 440.0 L603.4 440.0 L633.1 440.0 L662.8 440.0 L692.4 440.0 L722.1 440.0 L751.7 440.0 L781.4 440.0 L811.0 440.0 L840.7 440.0 L870.3 440.0 L900.0 440.0" fill="none" stroke="#2dd4bf" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M40.0 440.0 L69.7 440.0 L99.3 440.0 L129.0 440.0 L158.6 421.1 L188.3 440.0 L217.9 440.0 L247.6 421.1 L277.2 430.6 L306.9 421.1 L336.6 440.0 L366.2 430.6 L395.9 440.0 L425.5 430.6 L455.2 374.0 L484.8 440.0 L514.5 440.0 L544.1 440.0 L573.8 440.0 L603.4 440.0 L633.1 440.0 L662.8 440.0 L692.4 440.0 L722.1 440.0 L751.7 440.0 L781.4 440.0 L811.0 440.0 L840.7 440.0 L870.3 440.0 L900.0 421.1 L900.0 440 L40.0 440 Z" fill="url(#areaG)"/>
+  <path d="M40.0 440.0 L69.7 440.0 L99.3 440.0 L129.0 440.0 L158.6 421.1 L188.3 440.0 L217.9 440.0 L247.6 421.1 L277.2 430.6 L306.9 421.1 L336.6 440.0 L366.2 430.6 L395.9 440.0 L425.5 430.6 L455.2 374.0 L484.8 440.0 L514.5 440.0 L544.1 440.0 L573.8 440.0 L603.4 440.0 L633.1 440.0 L662.8 440.0 L692.4 440.0 L722.1 440.0 L751.7 440.0 L781.4 440.0 L811.0 440.0 L840.7 440.0 L870.3 440.0 L900.0 421.1" fill="none" stroke="#2dd4bf" stroke-width="2" stroke-linejoin="round"/>
 </g>
 <circle cx="455.2" cy="374.0" r="4.5" fill="#2dd4bf" stroke="#050a18" stroke-width="2"/><text x="463.2" y="368.0" text-anchor="start" font-size="10.5" fill="#e8eefc">peak 7 on 11-20</text>
 <text x="40" y="456" font-size="9.5" fill="#8b9bc2">2026-11-06</text>
 <text x="900" y="456" text-anchor="end" font-size="9.5" fill="#8b9bc2">2026-12-05</text>
-<text x="470.0" y="472" text-anchor="middle" font-size="9" letter-spacing="1.5" fill="#4b5a80">AUTO-RENDERED 2026-12-05 07:58 UTC · GITHUB ACTIONS</text>
+<text x="470.0" y="472" text-anchor="middle" font-size="9" letter-spacing="1.5" fill="#4b5a80">AUTO-RENDERED 2026-12-05 20:39 UTC · GITHUB ACTIONS</text>
 </svg>
